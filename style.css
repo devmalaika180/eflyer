@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#navbar{
+    background-color: rgb(43, 42, 41);
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    gap: 30px;
+    clip-path: polygon(0 0, 100% 0, 94% 95%, 5% 95%);
+    width: 85%;
+    margin: 0 auto;
+}
+#navbar li{
+    list-style: none;
+    /* margin: 0 20px; */
+}
+
+#navbar li a{
+    color: white;
+    text-decoration: none;
+}
+#hero-section{
+    background: url('assets/banner-bg.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
